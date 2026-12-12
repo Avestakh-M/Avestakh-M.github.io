@@ -1,151 +1,106 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محمد اوستاخ | پردازش جلسات دوزبانه</title>
-    <style>
-        body {
-            font-family: 'Vazirmatn', Tahoma, sans-serif;
-            background-color: #f8f9fa;
-            color: #333;
-            line-height: 1.8;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 900px;
-            margin: 40px auto;
-            background: #fff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-        }
-        h1 {
-            color: #1a365d;
-            border-bottom: 2px solid #3182ce;
-            padding-bottom: 10px;
-        }
-        h2 {
-            color: #2b6cb0;
-            margin-top: 30px;
-        }
-        .author-info {
-            font-size: 1.1em;
-            color: #4a5568;
-            margin-bottom: 20px;
-        }
-        .abstract {
-            background-color: #ebf8ff;
-            padding: 20px;
-            border-right: 4px solid #3182ce;
-            border-radius: 4px;
-            text-align: justify;
-        }
-        .metrics {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            margin: 20px 0;
-            gap: 10px;
-        }
-        .metric-card {
-            background: #fff;
-            border: 1px solid #e2e8f0;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: center;
-            min-width: 200px;
-            flex: 1;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
-        }
-        .metric-value {
-            font-size: 1.5em;
-            font-weight: bold;
-            color: #e53e3e;
-        }
-        .btn {
-            display: inline-block;
-            padding: 12px 24px;
-            margin: 10px 5px;
-            background-color: #3182ce;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 6px;
-            transition: background 0.3s;
-            font-weight: bold;
-        }
-        .btn:hover {
-            background-color: #2b6cb0;
-        }
-        .btn-outline {
-            background-color: transparent;
-            color: #3182ce;
-            border: 2px solid #3182ce;
-        }
-        .btn-outline:hover {
-            background-color: #3182ce;
-            color: #fff;
-        }
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #e2e8f0;
-            color: #718096;
-            font-size: 0.9em;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Mohammad Avestakh — AI engineer and researcher building practical intelligent systems in speech, machine learning and software engineering.">
+  <meta property="og:title" content="Mohammad Avestakh | AI · Research · Engineering">
+  <meta property="og:description" content="Applied AI projects, research and engineering systems.">
+  <title>Mohammad Avestakh — AI · Research · Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d18;--panel:#101827;--panel2:#0d1523;--line:rgba(151,174,211,.16);--text:#edf3ff;--muted:#9aabc5;--blue:#69a8ff;--cyan:#6be0df;--violet:#a78bfa;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 4%,rgba(53,104,181,.18),transparent 30%),radial-gradient(ellipse at 8% 32%,rgba(75,65,155,.12),transparent 28%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}body.fa{font-family:"Vazirmatn",sans-serif;direction:rtl}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.13em;font-size:17px}.brand span{color:var(--blue)}.navlinks{display:flex;align-items:center;gap:27px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--text)}.navright{display:flex;gap:10px;align-items:center}.lang,.menu{border:1px solid var(--line);background:#111b2b;color:var(--text);border-radius:10px;padding:9px 13px;font:inherit;font-size:12px;cursor:pointer}.menu{display:none}.hero{padding:105px 0 82px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(105,168,255,.13);border-radius:50%;right:-170px;top:30px;box-shadow:0 0 0 42px rgba(105,168,255,.025),0 0 0 90px rgba(105,168,255,.018);pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(107,224,223,.22);background:rgba(107,224,223,.06);color:#9cebea;border-radius:99px;padding:7px 13px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}h1{font-size:clamp(44px,7vw,78px);line-height:1.06;letter-spacing:-.055em;margin:25px 0 18px;max-width:850px}.gradient{background:linear-gradient(100deg,#f4f7ff 4%,#8dbdff 52%,#82e5e0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:700px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:11px;padding:12px 18px;font-size:13px;font-weight:700;transition:.2s;border:1px solid transparent}.btn.primary{background:linear-gradient(110deg,#4289ec,#6b9fff);color:#07111f;box-shadow:0 10px 28px rgba(67,137,236,.2)}.btn.secondary{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:45px;color:#8092ad;font-size:12px}.hero-meta span{display:flex;gap:8px;align-items:center}.hero-meta b{color:#d8e6ff;font-weight:600}.section{padding:76px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:700}.section h2{font-size:clamp(27px,4vw,39px);letter-spacing:-.04em;margin:7px 0 0;line-height:1.2}.sub{color:var(--muted);font-size:14px;max-width:530px;margin:10px 0 0}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(20,33,53,.96),rgba(12,20,34,.98));border:1px solid var(--line);border-radius:18px;padding:25px;min-height:320px;display:flex;flex-direction:column;transition:.25s}.project:hover{transform:translateY(-4px);border-color:rgba(105,168,255,.45);box-shadow:0 18px 50px rgba(0,0,0,.2)}.project.featured{grid-column:span 2;min-height:350px;background:radial-gradient(ellipse at 88% 12%,rgba(66,137,236,.19),transparent 35%),linear-gradient(145deg,#14233a,#0d1728)}.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.tag{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#a8c9ff;border:1px solid rgba(105,168,255,.25);background:rgba(105,168,255,.07);padding:5px 9px;border-radius:7px}.project-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(105,168,255,.11);color:#9fc6ff;font-size:20px}.project h3{font-size:22px;letter-spacing:-.025em;margin:18px 0 8px}.project p{color:var(--muted);font-size:13px;max-width:680px;margin:0 0 18px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:8px}.chips span{font-size:10px;color:#a9b8ce;border:1px solid rgba(151,174,211,.14);padding:5px 8px;border-radius:6px}.project-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:20px;font-size:12px;font-weight:700}.project-links a{color:#9fc6ff}.project-links a:hover{color:#fff}.project-links a.disabled{color:#62728a;cursor:default}.project.featured .project-content{display:grid;grid-template-columns:1.5fr .8fr;gap:28px;align-items:center}.mini-architecture{border:1px solid rgba(151,174,211,.16);background:rgba(4,10,20,.3);border-radius:14px;padding:16px;display:grid;gap:8px}.layer{font-size:10px;color:#c5d5ed;border:1px solid rgba(105,168,255,.19);background:rgba(105,168,255,.055);padding:8px 10px;border-radius:7px;text-align:center}.layer:not(:last-child):after{content:"↓";display:block;color:#6b9de0;margin-bottom:-15px;transform:translateY(12px)}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(18,29,47,.9),rgba(11,19,32,.9));border:1px solid var(--line);border-radius:18px;padding:27px}.panel p{color:var(--muted);font-size:14px;margin:12px 0 0}.focus-list{display:grid;gap:12px;margin-top:18px}.focus{display:flex;gap:12px;align-items:flex-start}.focus-mark{width:28px;height:28px;flex:0 0 28px;border-radius:8px;background:rgba(107,224,223,.09);color:var(--cyan);display:grid;place-items:center;font-size:13px}.focus strong{display:block;font-size:13px}.focus small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.skill{padding:9px 12px;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:9px;font-size:12px;color:#d0def2}.skill em{font-style:normal;color:var(--blue);margin-inline-start:5px}.research{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.research-card{padding:22px;border-radius:15px;border:1px solid var(--line);background:rgba(15,24,39,.7)}.research-card .num{font-size:11px;color:var(--cyan);letter-spacing:.14em}.research-card h3{font-size:16px;margin:11px 0 7px}.research-card p{font-size:12px;color:var(--muted);margin:0}.contact{padding:42px;border-radius:20px;border:1px solid rgba(105,168,255,.22);background:radial-gradient(ellipse at 95% 0,rgba(70,126,210,.17),transparent 45%),#101a2b;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:clamp(25px,4vw,36px);margin:0}.contact p{color:var(--muted);font-size:13px;margin:9px 0 0}.footer{border-top:1px solid var(--line);padding:25px 0 35px;color:#7587a2;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:#a9c8f6}.fa .brand{letter-spacing:0}.fa h1,.fa h2,.fa h3{letter-spacing:0}.fa .eyebrow,.fa .kicker{letter-spacing:0}.fa .project-links,.fa .hero-meta{direction:rtl}.fa .project.featured .project-content{direction:rtl}
+    @media(max-width:800px){.navlinks{display:none}.menu{display:inline-block}.hero{padding:78px 0 60px}.project.featured .project-content{grid-template-columns:1fr}.mini-architecture{display:none}.about-grid{grid-template-columns:1fr}.research{grid-template-columns:1fr}.contact{padding:28px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.project-grid{grid-template-columns:1fr}.project.featured{grid-column:auto}.project{min-height:0;padding:21px}.hero-meta{gap:12px}.section{padding:58px 0}.section-head{display:block}.hero:after{opacity:.5}.btn{padding:11px 14px}.contact .btn{width:100%}}
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>چارچوب تفسیرپذیر برای پردازش جریانی و آفلاین جلسات دوزبانه</h1>
-        <div class="author-info">
-            <strong>نویسنده:</strong> محمد اوستاخ<br>
-            کارشناسی ارشد هوش مصنوعی و رباتیک، دانشگاه آزاد اسلامی، واحد تهران مرکزی
-        </div>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#home">AVESTAKH<span>.</span></a>
+  <nav class="navlinks" aria-label="Primary navigation">
+    <a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a><a href="#about" data-en="About" data-fa="درباره من">About</a><a href="#expertise" data-en="Expertise" data-fa="تخصص‌ها">Expertise</a><a href="#research" data-en="Research" data-fa="پژوهش">Research</a><a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a>
+  </nav>
+  <div class="navright"><button class="lang" id="langBtn" type="button">فارسی</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+<main id="home">
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow"><span class="dot"></span><span data-en="AI ENGINEERING · APPLIED RESEARCH" data-fa="مهندسی هوش مصنوعی · پژوهش کاربردی">AI ENGINEERING · APPLIED RESEARCH</span></div>
+    <h1><span data-en="Building intelligent" data-fa="ساخت راهکارهای">Building intelligent</span><br><span class="gradient" data-en="systems that matter." data-fa="هوشمند و اثرگذار.">systems that matter.</span></h1>
+    <p class="lead" data-en="I'm Mohammad Avestakh — an AI engineer and software developer focused on turning research and complex engineering challenges into practical, reliable intelligent systems." data-fa="من محمد اوستاخ هستم؛ مهندس هوش مصنوعی و توسعه‌دهنده نرم‌افزار، با تمرکز بر تبدیل پژوهش و مسائل پیچیده مهندسی به سامانه‌های هوشمند، کاربردی و قابل اتکا.">I'm Mohammad Avestakh — an AI engineer and software developer focused on turning research and complex engineering challenges into practical, reliable intelligent systems.</p>
+    <div class="actions"><a class="btn primary" href="#projects"><span data-en="Explore AI projects" data-fa="مشاهده پروژه‌های هوش مصنوعی">Explore AI projects</span> ↗</a><a class="btn secondary" href="https://github.com/Avestakh-M" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="hero-meta"><span>⌘ <b data-en="Applied AI & Deep Learning" data-fa="هوش مصنوعی و یادگیری عمیق">Applied AI & Deep Learning</b></span><span>◈ <b data-en="Software Engineering" data-fa="مهندسی نرم‌افزار">Software Engineering</b></span><span>◎ <b data-en="Research-driven development" data-fa="توسعه پژوهش‌محور">Research-driven development</b></span></div>
+  </div></section>
 
-        <div class="abstract">
-            <strong>چکیده:</strong> پردازش خودکار جلسات آنلاین دوزبانه (فارسی-انگلیسی) با چالش‌های بنیادینی نظیر جابه‌جایی زبان، همپوشانی گفتار گویندگان، محدودیت‌های تأخیر و نیاز به مقیاس‌پذیری و تفسیرپذیری مواجه است. این پژوهش چارچوبی یکپارچه و دوحالته معرفی می‌کند که از دو حالت جریانی و آفلاین پشتیبانی می‌کند. معماری پیشنهادی متشکل از شش لایه اصلی شامل پیش‌پردازش تطبیقی صوت، بازشناسی گفتار مبتنی بر مدل پایه، تفکیک گوینده، خلاصه‌سازی اجماع محور، لایه تفسیرپذیری و استقرار توزیع‌شده است.
-        </div>
-
-        <h2>نتایج کلیدی آزمایش</h2>
-        <div class="metrics">
-            <div class="metric-card">
-                <div>نرخ خطای کلمه (WER)</div>
-                <div class="metric-value">5.56%</div>
-                <small>LibriSpeech</small>
-            </div>
-            <div class="metric-card">
-                <div>تأخیر تفکیک گوینده</div>
-                <div class="metric-value">0.15s</div>
-                <small>Pyannote 3.1</small>
-            </div>
-            <div class="metric-card">
-                <div>امتیاز اطمینان خلاصه‌سازی</div>
-                <div class="metric-value">59.08%</div>
-                <small>Explainability Layer</small>
-            </div>
-        </div>
-
-        <h2>دریافت منابع</h2>
-        <p style="text-align: center;">برای مطالعه جزئیات بیشتر، می‌توانید از لینک‌های زیر استفاده کنید:</p>
-        
-        <!-- این بخش باعث می‌شود دکمه‌ها دقیقا وسط چین شوند -->
-        <div style="text-align: center; margin-top: 20px;">
-            <!-- دکمه دانلود مقاله -->
-            <a href="https://raw.githubusercontent.com/Avestakh-M/Explainable-Bilingual-Meeting-Framework/main/Avestakh_Paper.pdf" class="btn" target="_blank" rel="noopener">📄 دانلود مقاله (PDF)</a>
-            
-            <!-- دکمه مشاهده کدها -->
-            <a href="https://github.com/Avestakh-M/Explainable-Bilingual-Meeting-Framework" class="btn btn-outline" target="_blank" rel="noopener">💻 مشاهده سورس کدها</a>
-            
-            <!-- دکمه اجرای کولب -->
-            <a href="https://colab.research.google.com/github/Avestakh-M/Explainable-Bilingual-Meeting-Framework/blob/main/Avestakh_Framework.ipynb" class="btn btn-outline" target="_blank" rel="noopener">▶️ اجرای آنلاین در Colab</a>
-        </div>
-
-        <footer>
-            © ۱۴۰۵ محمد اوستاخ | تمامی حقوق محفوظ است.
-        </footer>
+  <section class="section" id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="kicker" data-en="SELECTED WORK" data-fa="پروژه‌های منتخب">SELECTED WORK</div><h2 data-en="AI projects, built to be explored." data-fa="پروژه‌های هوش مصنوعی؛ برای مشاهده و تجربه.">AI projects, built to be explored.</h2><p class="sub" data-en="A selection of research and implementation work. Open the source code or launch the available interactive notebook demos." data-fa="مجموعه‌ای از پروژه‌های پژوهشی و اجرایی. کد منبع را ببینید یا نسخه‌های قابل اجرای موجود را در Google Colab اجرا کنید.">A selection of research and implementation work. Open the source code or launch the available interactive notebook demos.</p></div></div>
+    <div class="project-grid">
+      <article class="project featured">
+        <div class="project-top"><span class="tag" data-en="FEATURED RESEARCH · SPEECH AI" data-fa="پژوهش شاخص · هوش مصنوعی گفتار">FEATURED RESEARCH · SPEECH AI</span><span class="project-icon">◉</span></div>
+        <div class="project-content"><div>
+          <h3>Explainable Bilingual Meeting Framework</h3>
+          <p data-en="An explainable, six-layer framework for streaming and offline Persian–English meeting processing. It brings together audio preprocessing, Whisper-based speech recognition, speaker diarization, multilingual summarization, evidence tracing and distributed deployment." data-fa="چارچوبی شش‌لایه و تفسیرپذیر برای پردازش جریانی و آفلاین جلسات فارسی–انگلیسی؛ شامل پیش‌پردازش صوت، بازشناسی گفتار مبتنی بر Whisper، تفکیک گوینده، خلاصه‌سازی چندزبانه، ردیابی شواهد و استقرار توزیع‌شده.">An explainable, six-layer framework for streaming and offline Persian–English meeting processing. It brings together audio preprocessing, Whisper-based speech recognition, speaker diarization, multilingual summarization, evidence tracing and distributed deployment.</p>
+          <div class="chips"><span>Whisper</span><span>Pyannote</span><span>mT5</span><span>Explainable AI</span><span>Ray Serve</span></div>
+          <div class="project-links"><a href="https://colab.research.google.com/github/Avestakh-M/Explainable-Bilingual-Meeting-Framework/blob/main/Avestakh_Framework.ipynb" target="_blank" rel="noopener" data-en="▶ Run in Colab" data-fa="▶ اجرا در Colab">▶ Run in Colab</a><a href="https://github.com/Avestakh-M/Explainable-Bilingual-Meeting-Framework" target="_blank" rel="noopener" data-en="⌘ Source code" data-fa="⌘ کد منبع">⌘ Source code</a><a href="https://raw.githubusercontent.com/Avestakh-M/Explainable-Bilingual-Meeting-Framework/main/Avestakh_Paper.pdf" target="_blank" rel="noopener" data-en="↗ Research paper" data-fa="↗ مقاله پژوهشی">↗ Research paper</a></div>
+        </div><div class="mini-architecture" aria-label="Six-layer architecture"><div class="layer">01 · Audio preprocessing & VAD</div><div class="layer">02 · Speech recognition</div><div class="layer">03 · Speaker diarization</div><div class="layer">04 · Multilingual summarization</div><div class="layer">05 · Explainability & evidence</div><div class="layer">06 · Distributed deployment</div></div></div>
+      </article>
+      <article class="project">
+        <div class="project-top"><span class="tag" data-en="BIG DATA · SPEECH ANALYTICS" data-fa="کلان‌داده · تحلیل گفتار">BIG DATA · SPEECH ANALYTICS</span><span class="project-icon">▦</span></div>
+        <h3>MeetLens</h3>
+        <p data-en="A meeting-audio pipeline combined with a big-data evaluation layer: distributed processing with Ray, Parquet-based storage, corpus analytics, speaker-aware error analysis and scalability experiments." data-fa="خط لوله پردازش صوت جلسات همراه با لایه ارزیابی کلان‌داده؛ پردازش توزیع‌شده با Ray، ذخیره‌سازی Parquet، تحلیل پیکره، بررسی خطا در سطح گوینده و آزمایش مقیاس‌پذیری.">A meeting-audio pipeline combined with a big-data evaluation layer: distributed processing with Ray, Parquet-based storage, corpus analytics, speaker-aware error analysis and scalability experiments.</p>
+        <div class="chips"><span>Python</span><span>Ray</span><span>Parquet</span><span>Whisper</span><span>Analytics</span></div>
+        <div class="project-links"><a href="https://colab.research.google.com/github/Avestakh-M/meetlens/blob/main/notebooks/01_full_pipeline_colab.ipynb" target="_blank" rel="noopener" data-en="▶ Run in Colab" data-fa="▶ اجرا در Colab">▶ Run in Colab</a><a href="https://github.com/Avestakh-M/meetlens" target="_blank" rel="noopener" data-en="⌘ Source code" data-fa="⌘ کد منبع">⌘ Source code</a></div>
+      </article>
+      <article class="project">
+        <div class="project-top"><span class="tag" data-en="COMPUTER VISION · CNN" data-fa="بینایی ماشین · شبکه عصبی کانولوشنی">COMPUTER VISION · CNN</span><span class="project-icon">▧</span></div>
+        <h3>Persian Handwritten Digit Recognition</h3>
+        <p data-en="A computer-vision project focused on recognizing handwritten Persian digits using a convolutional neural network (CNN)." data-fa="پروژه‌ای در حوزه بینایی ماشین برای شناسایی ارقام دست‌نویس فارسی با استفاده از شبکه عصبی کانولوشنی (CNN).">A computer-vision project focused on recognizing handwritten Persian digits using a convolutional neural network (CNN).</p>
+        <div class="chips"><span>Python</span><span>CNN</span><span>Computer Vision</span><span>Persian OCR</span></div>
+        <div class="project-links"><a href="https://github.com/Avestakh-M/persian-digits-project" target="_blank" rel="noopener" data-en="⌘ Source code" data-fa="⌘ کد منبع">⌘ Source code</a></div>
+      </article>
     </div>
+    <div style="text-align:center;margin-top:24px"><a class="btn secondary" href="https://github.com/Avestakh-M?tab=repositories" target="_blank" rel="noopener"><span data-en="View all public repositories" data-fa="مشاهده همه مخازن عمومی">View all public repositories</span> ↗</a></div>
+  </div></section>
+
+  <section class="section" id="about"><div class="wrap">
+    <div class="section-head"><div><div class="kicker" data-en="ABOUT" data-fa="درباره من">ABOUT</div><h2 data-en="Engineering mindset. Research depth." data-fa="نگاه مهندسی؛ عمق پژوهشی.">Engineering mindset. Research depth.</h2></div></div>
+    <div class="about-grid">
+      <div class="panel"><h3 data-en="A multidisciplinary approach" data-fa="نگاه چندرشته‌ای">A multidisciplinary approach</h3><p data-en="My background combines computer engineering, backend software development and applied engineering workflows. I am pursuing graduate studies in Artificial Intelligence and Robotics, with a practical focus on designing systems that can move beyond prototypes and address real problems." data-fa="پیشینه من ترکیبی از مهندسی کامپیوتر، توسعه نرم‌افزار سمت سرور و فرایندهای مهندسی کاربردی است. در مقطع کارشناسی ارشد هوش مصنوعی و رباتیک تحصیل می‌کنم و تمرکزم بر طراحی سامانه‌هایی است که از مرحله نمونه اولیه عبور کنند و مسائل واقعی را حل کنند.">My background combines computer engineering, backend software development and applied engineering workflows. I am pursuing graduate studies in Artificial Intelligence and Robotics, with a practical focus on designing systems that can move beyond prototypes and address real problems.</p><p data-en="I value measurable experiments, transparent system architecture, reproducible implementation and clear technical communication." data-fa="برای ارزیابی قابل اندازه‌گیری، معماری شفاف، پیاده‌سازی بازتولیدپذیر و مستندسازی فنی روشن اهمیت قائلم.">I value measurable experiments, transparent system architecture, reproducible implementation and clear technical communication.</p></div>
+      <div class="panel"><h3 data-en="What I bring" data-fa="حوزه‌های تجربه">What I bring</h3><div class="focus-list">
+        <div class="focus"><span class="focus-mark">01</span><div><strong data-en="Applied AI development" data-fa="توسعه هوش مصنوعی کاربردی">Applied AI development</strong><small data-en="From model selection to evaluation and deployment." data-fa="از انتخاب مدل تا ارزیابی و استقرار.">From model selection to evaluation and deployment.</small></div></div>
+        <div class="focus"><span class="focus-mark">02</span><div><strong data-en="Backend & system architecture" data-fa="معماری سیستم و بک‌اند">Backend & system architecture</strong><small data-en="Building maintainable services and integrated applications." data-fa="ساخت سرویس‌های قابل نگهداری و برنامه‌های یکپارچه.">Building maintainable services and integrated applications.</small></div></div>
+        <div class="focus"><span class="focus-mark">03</span><div><strong data-en="Engineering problem-solving" data-fa="حل مسائل مهندسی">Engineering problem-solving</strong><small data-en="Connecting software and AI with practical engineering needs." data-fa="پیوند نرم‌افزار و هوش مصنوعی با نیازهای واقعی مهندسی.">Connecting software and AI with practical engineering needs.</small></div></div>
+      </div></div>
+    </div>
+  </div></section>
+
+  <section class="section" id="expertise"><div class="wrap">
+    <div class="section-head"><div><div class="kicker" data-en="TECHNICAL EXPERTISE" data-fa="توانمندی‌های فنی">TECHNICAL EXPERTISE</div><h2 data-en="Tools for building real systems." data-fa="ابزارهایی برای ساخت سامانه‌های واقعی.">Tools for building real systems.</h2><p class="sub" data-en="A practical mix of AI, software engineering and technical computing." data-fa="ترکیبی کاربردی از هوش مصنوعی، مهندسی نرم‌افزار و محاسبات فنی.">A practical mix of AI, software engineering and technical computing.</p></div></div>
+    <div class="panel"><div class="skills"><span class="skill">Machine Learning <em>AI</em></span><span class="skill">Deep Learning <em>AI</em></span><span class="skill">Speech Processing <em>NLP</em></span><span class="skill">Computer Vision <em>CV</em></span><span class="skill">Big Data <em>Data</em></span><span class="skill">Python <em>Code</em></span><span class="skill">Java <em>Backend</em></span><span class="skill">Angular <em>Frontend</em></span><span class="skill">TensorFlow <em>ML</em></span><span class="skill">PyTorch <em>ML</em></span><span class="skill">AutoCAD <em>Engineering</em></span><span class="skill">Distributed Systems <em>Architecture</em></span></div></div>
+  </div></section>
+
+  <section class="section" id="research"><div class="wrap">
+    <div class="section-head"><div><div class="kicker" data-en="RESEARCH DIRECTIONS" data-fa="زمینه‌های پژوهشی">RESEARCH DIRECTIONS</div><h2 data-en="Where research meets application." data-fa="جایی که پژوهش به کاربرد می‌رسد.">Where research meets application.</h2></div></div>
+    <div class="research">
+      <article class="research-card"><div class="num">01 / SPEECH AI</div><h3 data-en="Bilingual speech intelligence" data-fa="هوشمندی گفتار دوزبانه">Bilingual speech intelligence</h3><p data-en="Speech recognition, diarization, meeting understanding and explainable summarization." data-fa="بازشناسی گفتار، تفکیک گوینده، درک جلسات و خلاصه‌سازی تفسیرپذیر.">Speech recognition, diarization, meeting understanding and explainable summarization.</p></article>
+      <article class="research-card"><div class="num">02 / INDUSTRIAL AI</div><h3 data-en="AI for engineering workflows" data-fa="هوش مصنوعی در فرایندهای مهندسی">AI for engineering workflows</h3><p data-en="Computer vision, intelligent inspection and data-driven engineering decision support." data-fa="بینایی ماشین، بازرسی هوشمند و پشتیبانی تصمیم مهندسی مبتنی بر داده.">Computer vision, intelligent inspection and data-driven engineering decision support.</p></article>
+      <article class="research-card"><div class="num">03 / DATA SYSTEMS</div><h3 data-en="Scalable intelligent systems" data-fa="سامانه‌های هوشمند مقیاس‌پذیر">Scalable intelligent systems</h3><p data-en="Big-data pipelines, distributed execution, evaluation and interpretable system design." data-fa="خطوط پردازش کلان‌داده، اجرای توزیع‌شده، ارزیابی و طراحی سامانه‌های تفسیرپذیر.">Big-data pipelines, distributed execution, evaluation and interpretable system design.</p></article>
+    </div>
+  </div></section>
+
+  <section class="section" id="contact"><div class="wrap"><div class="contact"><div><div class="kicker" data-en="LET'S CONNECT" data-fa="در ارتباط باشیم">LET'S CONNECT</div><h2 data-en="Have a challenging idea?" data-fa="ایده‌ای چالش‌برانگیز دارید؟">Have a challenging idea?</h2><p data-en="Open to research collaboration, applied AI projects and engineering-focused opportunities." data-fa="آماده همکاری پژوهشی، پروژه‌های هوش مصنوعی کاربردی و فرصت‌های مبتنی بر مهندسی هستم.">Open to research collaboration, applied AI projects and engineering-focused opportunities.</p></div><a class="btn primary" href="https://github.com/Avestakh-M" target="_blank" rel="noopener"><span data-en="Connect on GitHub" data-fa="ارتباط در GitHub">Connect on GitHub</span> ↗</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Mohammad Avestakh. <span data-en="All rights reserved." data-fa="تمامی حقوق محفوظ است.">All rights reserved.</span></span><span>AI · Research · Engineering &nbsp;|&nbsp; <a href="https://github.com/Avestakh-M" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+<script>
+  const body=document.body, langBtn=document.getElementById('langBtn');
+  let current='en';
+  function setLang(lang){current=lang;const fa=lang==='fa';body.classList.toggle('fa',fa);document.documentElement.lang=lang;document.documentElement.dir=fa?'rtl':'ltr';document.querySelectorAll('[data-en][data-fa]').forEach(el=>{el.textContent=el.dataset[lang]});langBtn.textContent=fa?'English':'فارسی';document.title=fa?'محمد اوستاخ | هوش مصنوعی، پژوهش و مهندسی':'Mohammad Avestakh — AI · Research · Engineering';}
+  langBtn.addEventListener('click',()=>setLang(current==='en'?'fa':'en'));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('menuBtn').addEventListener('click',()=>{const nav=document.querySelector('.navlinks');const open=nav.style.display==='flex';nav.style.display=open?'none':'flex';nav.style.position='absolute';nav.style.top='66px';nav.style.left='15px';nav.style.right='15px';nav.style.padding='18px';nav.style.flexDirection='column';nav.style.alignItems='stretch';nav.style.background='#101827';nav.style.border='1px solid rgba(151,174,211,.16)';nav.style.borderRadius='12px';});
+</script>
 </body>
 </html>
