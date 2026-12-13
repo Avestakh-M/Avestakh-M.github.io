@@ -106,6 +106,11 @@
         .badge-outline:hover { background: var(--primary-lighter); }
         .badge-green { background: var(--green); color: #fff; }
         .badge-green:hover { background: #2f855a; color: #fff; }
+        button.badge { font-family: inherit; cursor: pointer; }
+        .video-panel { max-width: 900px; margin: 28px auto 0; text-align: right; }
+        .video-panel h2 { font-size: 1.35em; margin: 0 0 14px; color: var(--ink); }
+        .video-panel video { display: block; width: 100%; border-radius: 12px; background: #000; }
+        .video-panel[hidden] { display: none; }
 
         /* ===== Sections ===== */
         section { padding: 55px 0; border-top: 1px solid var(--border); }
@@ -243,7 +248,7 @@
             <a href="https://raw.githubusercontent.com/Avestakh-M/meetlens/main/Avestakh_BigData_Presentation.pdf" class="badge badge-outline" target="_blank" rel="noopener">📊 اسلایدهای ارائه</a>
 
             <!-- لینک فیلم -->
-            <a href="#video" class="badge badge-green">▶️ نمایش ویدئو</a>
+            <button type="button" id="toggleVideo" class="badge badge-green" aria-expanded="false" aria-controls="videoPanel">▶️ نمایش ویدئو</button>
 
             <!-- لینک Colab -->
             <a href="https://colab.research.google.com/github/Avestakh-M/meetlens/blob/main/notebooks/01_full_pipeline_colab.ipynb" class="badge badge-outline" target="_blank" rel="noopener">▶️ اجرای آنلاین (Colab)</a>
@@ -251,20 +256,16 @@
             <!-- لینک سورس کد -->
             <a href="https://github.com/Avestakh-M/meetlens" class="badge badge-primary" target="_blank" rel="noopener">💻 سورس کد در گیت‌هاب</a>
         </div>
+        <div id="videoPanel" class="video-panel" hidden>
+            <h2>ویدئوی معرفی پروژه</h2>
+            <video controls preload="none" playsinline>
+                <source src="https://raw.githubusercontent.com/Avestakh-M/meetlens/main/Avestakh_BigData_Presentation.mp4" type="video/mp4">
+                مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+            </video>
+        </div>
     </div>
 </header>
 
-<!-- ============ PROJECT VIDEO ============ -->
-<section id="video" class="soft">
-    <div class="container">
-        <h2>ویدئوی معرفی پروژه</h2>
-        <p class="lead">برای مشاهده ویدئو، دکمه پخش را انتخاب کنید.</p>
-        <video controls preload="metadata" playsinline style="display:block;width:100%;max-width:900px;margin:0 auto;border-radius:12px;background:#000;">
-            <source src="https://raw.githubusercontent.com/Avestakh-M/meetlens/main/Avestakh_BigData_Presentation.mp4" type="video/mp4">
-            مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
-        </video>
-    </div>
-</section>
 <!-- ============ KEY NUMBERS ============ -->
 <!-- اعداد نمونه؛ در صورت نیاز با مقادیر واقعی جایگزین کنید -->
 <section id="numbers">
@@ -417,6 +418,27 @@
     © ۱۴۰۵ محمد اوستاخ (Mohammad Avestakh) — MeetLens · 
     <a href="https://github.com/Avestakh-M/meetlens">GitHub</a>
 </footer>
+
+<script>
+    const videoToggle = document.getElementById('toggleVideo');
+    const videoPanel = document.getElementById('videoPanel');
+    const projectVideo = videoPanel.querySelector('video');
+
+    videoToggle.addEventListener('click', () => {
+        const willOpen = videoPanel.hidden;
+        videoPanel.hidden = !willOpen;
+        videoToggle.setAttribute('aria-expanded', String(willOpen));
+        videoToggle.textContent = willOpen ? '✕ بستن ویدئو' : '▶️ نمایش ویدئو';
+
+        if (willOpen) {
+            projectVideo.load();
+            videoPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } else {
+            projectVideo.pause();
+            projectVideo.currentTime = 0;
+        }
+    });
+</script>
 
 </body>
 </html>
